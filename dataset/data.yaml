@@ -1,0 +1,8 @@
+path: /Users/arysetya/Documents/Development/rnd/model-product-identifier/dataset
+train: images/train
+val: images/val
+nc: 3
+names:
+  0: product_small
+  1: product_medium
+  2: product_large
